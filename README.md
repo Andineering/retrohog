@@ -1,8 +1,10 @@
 # 🐗 RETRO HOG
 
-<img src="https://retrohog.xyz/retrohog_main_character_nobg.png" alt="Retro Hog" width="200" align="right" />
+<img src="https://retrohog.games/retrohog_main_character_nobg.png" alt="Retro Hog" width="200" align="right" />
 
 > **The Glitch Hunter** — Terminal City의 수호자. 버그를 잡고, 시스템을 지키며, 디지털 세계를 정화합니다.
+
+이 저장소는 RETRO HOG의 서비스 소개와 버그 제보·기능 제안을 위한 공개 공간입니다. 게임은 **[retrohog.games](https://retrohog.games)**에서 바로 플레이할 수 있습니다.
 
 ---
 
@@ -12,7 +14,7 @@
 
 그 혼돈 속에서 **Retro Hog**가 나타났습니다 — 충돌한 서버 잔해에서 깨어난 야생 멧돼지. 그는 디버거이자 자경단이며, 오직 투지 하나로 움직입니다.
 
-<img src="https://retrohog.xyz/retrohog_concept_art.png" alt="Retro Hog Concept Art" width="600" />
+<img src="https://retrohog.games/retrohog_concept_art.png" alt="Retro Hog Concept Art" width="600" />
 
 ### 핵심 프로토콜
 
@@ -45,37 +47,9 @@ Terminal City에서 생존을 위한 장비와 희귀한 아티팩트를 획득�
 
 ## 🌐 사이트
 
-**[retrohog.xyz](https://retrohog.xyz)** — 멀티플랫폼 게임 허브
+**[retrohog.games](https://retrohog.games)** — 멀티플랫폼 게임 허브
 
 지원 언어: 🇰🇷 한국어 · 🇺🇸 English · 🇯🇵 日本語
-
----
-
-## 🛠 기술 스택
-
-- **Vite** + **TypeScript** + **React**
-- **Tailwind CSS** + **shadcn/ui**
-- **Cloudflare Pages** (D1 데이터베이스, Pages Functions)
-- **i18next** (다국어 지원)
-
----
-
-## 🚀 로컬 실행
-
-```bash
-git clone https://github.com/Andineering/retrohog.git
-cd retrohog
-npm install
-npm run dev
-```
-
-개발 서버가 `http://localhost:5173`에서 실행됩니다.
-
-### 빌드
-
-```bash
-npm run build
-```
 
 ---
 
@@ -130,8 +104,6 @@ npm run build
 |---|---|
 | `bug` | 버그 리포트 |
 | `enhancement` | 기능 제안 |
-| `good first issue` | 처음 기여하기 좋은 이슈 |
-| `help wanted` | 도움이 필요한 이슈 |
 | `question` | 질문 |
 
 👉 **[이슈 등록하러 가기](https://github.com/Andineering/retrohog/issues/new)**
